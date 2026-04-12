@@ -35,6 +35,16 @@
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" />
   <img width="10" />
+  <img src="https://logo.svgcdn.com/logos/vue.svg" width="120" />
+  <img src="https://logo.svgcdn.com/logos/vue.svg" width="120" />
+￼ Star
+￼
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" />
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" />
