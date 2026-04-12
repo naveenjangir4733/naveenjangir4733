@@ -47,8 +47,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" />
   <img width="10" />
   
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" color="white" height="30" />
-  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/express.svg" height="30" style="filter: invert(1);" />
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" />
   <img width="10" />
