@@ -35,8 +35,8 @@
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" />
   <img width="10" />
-  <img src="https://logo.svgcdn.com/logos/vue.svg" width="120" />
-  <img src="https://logo.svgcdn.com/logos/vue.svg" width="120" />
+  <img src="https://logo.svgcdn.com/logos/vue.svg" width="30" />
+  <img src="https://logo.svgcdn.com/logos/vue.svg" width="30" />
 ￼ Star
 ￼
 Footer
